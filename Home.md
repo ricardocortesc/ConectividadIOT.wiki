@@ -14,7 +14,8 @@ Texto
 
 ### Protocolos Utilizados
 
-Texto
+- MQTT
+- DHCP
 
 ## Proceso de validación
 
@@ -22,7 +23,8 @@ Texto
 
 ### Desafíos
 
-Texto
+- Configuración del protocolo MQTT:
+- 
 
 ## Referencias de apoyo
 
