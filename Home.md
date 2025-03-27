@@ -14,8 +14,9 @@ Texto
 
 ### Protocolos Utilizados
 
-- MQTT
-- DHCP
+- MQTT: Se define como "[...] es un protocolo de mensajería basado en estándares, o un conjunto de reglas, que se utiliza para la comunicación de un equipo a otro." [1].
+- DHCP: Se define como "[...] El protocolo dinámico de configuración de host (DHCP) se utiliza para asignar dinámicamente direcciones de protocolo de Internet (IP) a cada host en la red de su organización." [2].
+-  
 
 ## Proceso de validación
 
@@ -28,4 +29,6 @@ Texto
 
 ## Referencias de apoyo
 
-Texto
+[1] "¿Qué es MQTT?", Amazon Web Services. [En línea]. Disponible en: https://aws.amazon.com/es/what-is/mqtt/.
+
+[2] "¿Qué es DHCP? ¿Cómo funciona DHCP? ¿Por qué es importante?", Fortinet. [En línea]. Disponible en: https://www.fortinet.com/lat/resources/cyberglossary/dynamic-host-configuration-protocol-dhcp.
