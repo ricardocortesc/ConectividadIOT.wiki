@@ -18,13 +18,13 @@ Texto
 - DHCP: También llamado "[...] _El protocolo dinámico de configuración de host (DHCP) se utiliza para asignar dinámicamente direcciones de protocolo de Internet (IP) a cada host en la red de su organización._" [2].
 
 ## Proceso de validación
-
-
+Para cada fase del desarrollo, como selección de componentes, implementación del protocolo MQTT y la activación de actuadores, se presentaron varios inconvenientes que trajeron consigo el retardo del proceso de desarrollo, para los cuales se les dedicó el tiempo necesario para analizar el origen del problema y las posibles alternativas para dar con un funcionamiento correcto y garantizar la conectividad de cada uno de los dispositivos presentes.
 
 ### Desafíos
 
-- Configuración del protocolo MQTT: Se tuvo mucha confusión al principio con la configuración inicial para este protocolo debido a que no ubicaba en que opción del Home Gateway se encontraba por lo cual retrasó mucho el desarrollo teniendo en cuenta que se debía de implementar. Para ello se realizó una investigación para lograr encontrar una guía que nos proporcionara claridad con la implementación del protocolo MQTT, empleando un video tutorial que sirvió de ayuda para lograr esto.
-- 
+- Desconocimiento de los componentes necesarios: En un principio es difícil establecer qué componentes son los necesarios para cumplir con un diseño óptimo y claro, teniendo en cuenta que no solo es encontrar aquellos ya establecidos para variables como puede ser la temperatura, sino también determinar aquellos que permitirán la conectividad entre dispositivos de forma correcta. Guías encontradas por medio de videos en la web sirvieron de gran apoyo para determinar los componentes necesarios y la ubicación de cada uno para colocarlos en el tablero de Cisco Packet Tracer y empezar con el proceso de desarrollo.
+- Configuración del protocolo MQTT: Se tuvo mucha confusión al principio con la configuración inicial para este protocolo debido a que no ubicaba en qué opción del Home Gateway se encontraba, por lo cual retrasó mucho el desarrollo, teniendo en cuenta que se debía de implementar. Para ello se realizó una investigación para lograr encontrar una guía que nos proporcionara claridad con la implementación del protocolo MQTT, empleando un video tutorial que sirvió de ayuda para lograr esto.
+- Problemas con los actuadores: Para el apartado de la conectividad de los actuadores, estos ralentizaron en gran medida el proceso de desarrollo del diseño en Cisco Packet Tracer debido a que no se activaban en ningún momento o presentaban un comportamiento extraño, lo cual en un inicio no implementó completamente, sino parcialmente, ya que el aspersor sí mostraba un funcionamiento óptimo, mientras que el ventilador presentó inconvenientes. Se notó que, al reemplazar los actuadores actuales por unos nuevos, realizando la configuración respectiva, mostraron un funcionamiento óptimo.
 
 ## Referencias de apoyo
 
