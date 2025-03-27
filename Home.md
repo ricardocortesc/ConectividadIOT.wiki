@@ -20,7 +20,7 @@ Texto
 
 ## Proceso de validación
 
-Texto
+
 
 ### Desafíos
 
