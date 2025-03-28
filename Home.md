@@ -6,7 +6,9 @@ El sistema IoT desarrollado y simulado en la aplicación _Packet Tracer_ está a
 
 ### Descripción del Diseño
 
-Texto
+## Selección de actuadores y sensores
+
+Después de haber analizado todos los dispositivos disponibles en el simulador, se llegó a la conclusión de que el monitor de humedad, el detector de dióxido de carbono y el termostato eran los dispositivos más similares a los sensores necesarios para el sistema IoT, de la misma polla
 
 ### Tipo de Red
 
