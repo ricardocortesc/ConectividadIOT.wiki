@@ -2,7 +2,7 @@
 
 ## Descripción general del diseño
 
-Texto
+El sistema IoT desarrollado y simulado en la aplicación _Packet Tracer_ está aplicado para un contexto de un invernadero que requiere la medición de ciertas variables como la humedad del suelo, la temperatura y la calidad del aire para activar ciertos actuadores como ventiladores y aspersores para regular las condiciones, para así lograr un ambiente óptimo en el invernadero. Teniendo en cuenta el contexto dado, se ha diseñado la estructura de la red para simularla en la aplicación de _Packet Tracer_, de forma que se ha automatizado el proceso de ventilación y riego de cultivos dentro del invernadero.
 
 ### Descripción del Diseño
 
