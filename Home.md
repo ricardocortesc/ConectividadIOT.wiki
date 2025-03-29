@@ -33,11 +33,18 @@ Las condiciones de encendido y apagado de los actuadores se han realizado desde 
 
 ## ¿Qué utilidad se le daría al protocolo MQTT?
 
-El sistema de publicación y suscripción proporciona diversas ventajas en la comunicación del sistema a través de la gestión del tráfico de red, puesto que este protocolo permite crear numerosos "tópicos" en los que sólo se enviarán y recibirán los datos de relevancia, optimizando así el consumo de ancho de banda y reduciendo la carga de procesamiento. En el caso del sistema IoT en el invernadero, el protocolo MQTT se usaría para dividir el tráfico de datos en dos principales tópicos encargados de 
+El sistema de publicación y suscripción proporciona diversas ventajas en la comunicación del sistema a través de la gestión del tráfico de red, puesto que este protocolo permite crear numerosos "tópicos" en los que sólo se enviarán y recibirán los datos de relevancia, optimizando así el consumo de ancho de banda y reduciendo la carga de procesamiento. En el caso del sistema IoT en el invernadero, el protocolo MQTT se usaría para dividir el tráfico de datos en dos principales tópicos: uno encargado de la gestión de los ventiladores y otro encargado de gestionar los sistemas de riego, de forma que el tópico para los ventiladores sólo recibiría los datos sobre la temperatura y la calidad de aire, mientras que el otro tópico recibiría los datos de humedad del suelo, permitiendo así activar o desactivar los actuadores de forma eficiente.
 
 ### Tipo de Red
 
-mierda
+## Red de Área Local (LAN)
+
+![image](https://github.com/user-attachments/assets/721d2b5c-dfb7-4e94-aee8-f6fe084a58b0)
+
+
+#### **Fig. 2** Red simulada en Packet Tracer
+
+El tipo de red observado en la anterior se clasifica como una red de área local debido a que todos los dispositivos están conectados a un mismo dispositivo, lo que quiere decir que es una topología en estrella teniendo como nodo central el Home Gateway, por otra parte, todos los dispositivos están conectados a la misma red, cuya dirección es 192.168.25.0/24.
 
 ### Protocolos Utilizados
 
