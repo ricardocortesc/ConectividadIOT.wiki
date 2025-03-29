@@ -4,24 +4,24 @@
 
 El sistema IoT desarrollado y simulado en la aplicación _Packet Tracer_ está aplicado para un contexto de un invernadero que requiere la medición de ciertas variables como la humedad del suelo, la temperatura y la calidad del aire para activar ciertos actuadores como ventiladores y aspersores para regular las condiciones, para así lograr un ambiente óptimo en el invernadero. Teniendo en cuenta el contexto dado, se ha diseñado la estructura de la red para simularla en la aplicación de _Packet Tracer_, de forma que se ha automatizado el proceso de ventilación y riego de cultivos dentro del invernadero.
 
-### Descripción del Diseño
+## Descripción del Diseño
 
-## Selección de actuadores y sensores
+### Selección de actuadores y sensores
 
 Después de haber analizado todos los dispositivos disponibles en el simulador, se llegó a la conclusión de que el monitor de humedad, el detector de dióxido de carbono, termostato, el ventilador de techo y el aspersor eran los dispositivos más similares a los sensores necesarios para el sistema IoT.
 
-## Selección de componentes de red
+### Selección de componentes de red
 
 - **Home Gateway (DLC100):** Es el dispositivo encargado de gestionar la comunicación entre los dispositivos IoT.
 
 - **Server MQTT:** Actúa como el Broker o Agente MQTT del sistema, es decir, que maneja la comunicación entre dispositivos IoT mediante el modelo de publicación y suscripción.
 - **Laptop:** Se encarga de monitorear los dispositivos IoT, además de encender o apagar los actuadores en función de los valores de los sensores.
 
-## Direccionamiento IP
+### Direccionamiento IP
 
 Para la configuración de las direcciones IP se ha utilizado el servicio DHCP ofrecido por el Home Gateway, de esta forma se asignaron de manera automática las direcciones IP de los dispositivos IoT y de la laptop. Para el servidor MQTT se ha decidido no utilizar el servicio DHCP con el fin de mantener una IP estática para el mismo, esto con el objetivo de realizar la configuración de clientes MQTT de forma sencilla, pues la próxima vez que se abriera la aplicación de Packet Tracer podría tener una dirección IP diferente, teniendo así que configurar la dirección del MQTT Broker desde cada "cliente" con una dirección distinta.
 
-## Condiciones para la activación de actuadores
+### Condiciones para la activación de actuadores
 
 Las condiciones de encendido y apagado de los actuadores se han realizado desde la aplicación _IoT Monitor_ de la laptop colocando valores experimentales de los sensores, es decir, que los valores observados en la siguiente imagen no representan los estándares apropiados para el crecimiento de cultivos en un invernadero. Para modificar los valores detectados por los sensores, se ha utilizado el apartado "Environment" del simulador para observar el comportamiento de los actuadores con los cambios de temperatura y de nivel de dióxido de carbono y de humedad.
 
