@@ -12,11 +12,10 @@ Después de haber analizado todos los dispositivos disponibles en el simulador, 
 
 ## Selección de componentes de red
 
-* **Home Gateway (DLC100): ** Es el dispositivo encargado de gestionar la comunicación entre los dispositivos IoT.
+- **Home Gateway (DLC100):** Es el dispositivo encargado de gestionar la comunicación entre los dispositivos IoT.
 
-* **Server MQTT:** Actúa como el Broker o Agente MQTT del sistema, es decir, que maneja la comunicación entre dispositivos IoT mediante el modelo de publicación y suscripción.
-
-* **Laptop: ** Se encarga de monitorear los dispositivos IoT, además de encender o apagar los actuadores en función de los valores de los sensores.
+- **Server MQTT:** Actúa como el Broker o Agente MQTT del sistema, es decir, que maneja la comunicación entre dispositivos IoT mediante el modelo de publicación y suscripción.
+- **Laptop: ** Se encarga de monitorear los dispositivos IoT, además de encender o apagar los actuadores en función de los valores de los sensores.
 
 ## Direccionamiento IP
 
