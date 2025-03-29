@@ -21,7 +21,7 @@ Después de haber analizado todos los dispositivos disponibles en el simulador, 
 
 Para la configuración de las direcciones IP se ha utilizado el servicio DHCP ofrecido por el Home Gateway, de esta forma se asignaron de manera automática las direcciones IP de los dispositivos IoT y de la laptop. Para el servidor MQTT se ha decidido no utilizar el servicio DHCP con el fin de mantener una IP estática para el mismo, esto con el objetivo de realizar la configuración de clientes MQTT de forma sencilla, pues la próxima vez que se abriera la aplicación de Packet Tracer podría tener una dirección IP diferente, teniendo así que configurar la dirección del MQTT Broker desde cada "cliente" con una dirección distinta. 
 
-Además, se realizó una configuración del protocolo MQTT, permitiendo explorar su funcionamiento entre los dispositivos IoT. Esto brinda una perspectiva sobre su posible aplicación en el desarrollo del sistema IoT de invernadero, donde su modelo de comunicación basado en publish-subscribe podría aportar beneficios en la gestión y transmisión de datos entre dispositivos.
+La configuración del protocolo MQTT ha permitido explorar su funcionamiento entre los dispositivos IoT. Esto brindó una perspectiva sobre su posible aplicación en el desarrollo del sistema IoT de invernadero, donde su modelo de comunicación basado en publish-subscribe podría aportar beneficios en la gestión y transmisión de datos entre dispositivos.
 
 ### Condiciones para la activación de actuadores
 
